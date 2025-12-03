@@ -1,0 +1,899 @@
+driver,final_pos,grid_pos,team,quali_time,track,year
+VER,1.0,1.0,Red Bull Racing,89.179,Bahrain,2024
+PER,2.0,5.0,Red Bull Racing,89.537,Bahrain,2024
+SAI,3.0,4.0,Ferrari,89.507,Bahrain,2024
+LEC,4.0,2.0,Ferrari,89.165,Bahrain,2024
+RUS,5.0,3.0,Mercedes,89.485,Bahrain,2024
+NOR,6.0,7.0,McLaren,89.614,Bahrain,2024
+HAM,7.0,9.0,Mercedes,89.71,Bahrain,2024
+PIA,8.0,8.0,McLaren,89.683,Bahrain,2024
+ALO,9.0,6.0,Aston Martin,89.542,Bahrain,2024
+STR,10.0,12.0,Aston Martin,89.965,Bahrain,2024
+ZHO,11.0,17.0,Kick Sauber,90.757,Bahrain,2024
+MAG,12.0,15.0,Haas F1 Team,90.529,Bahrain,2024
+RIC,13.0,14.0,RB,90.278,Bahrain,2024
+TSU,14.0,11.0,RB,90.129,Bahrain,2024
+ALB,15.0,13.0,Williams,90.221,Bahrain,2024
+HUL,16.0,10.0,Haas F1 Team,89.851,Bahrain,2024
+OCO,17.0,19.0,Alpine,90.793,Bahrain,2024
+GAS,18.0,20.0,Alpine,90.948,Bahrain,2024
+BOT,19.0,16.0,Kick Sauber,90.756,Bahrain,2024
+SAR,20.0,18.0,Williams,90.77,Bahrain,2024
+VER,1.0,1.0,Red Bull Racing,87.472,Saudi Arabian,2024
+PER,2.0,3.0,Red Bull Racing,87.807,Saudi Arabian,2024
+LEC,3.0,2.0,Ferrari,87.791,Saudi Arabian,2024
+PIA,4.0,5.0,McLaren,88.089,Saudi Arabian,2024
+ALO,5.0,4.0,Aston Martin,87.846,Saudi Arabian,2024
+RUS,6.0,7.0,Mercedes,88.316,Saudi Arabian,2024
+BEA,7.0,11.0,Ferrari,88.642,Saudi Arabian,2024
+NOR,8.0,6.0,McLaren,88.132,Saudi Arabian,2024
+HAM,9.0,8.0,Mercedes,88.46,Saudi Arabian,2024
+HUL,10.0,15.0,Haas F1 Team,89.055,Saudi Arabian,2024
+ALB,11.0,12.0,Williams,88.98,Saudi Arabian,2024
+MAG,12.0,13.0,Haas F1 Team,89.02,Saudi Arabian,2024
+OCO,13.0,17.0,Alpine,89.475,Saudi Arabian,2024
+SAR,14.0,19.0,Williams,89.526,Saudi Arabian,2024
+TSU,15.0,9.0,RB,88.547,Saudi Arabian,2024
+RIC,16.0,14.0,RB,89.025,Saudi Arabian,2024
+BOT,17.0,16.0,Kick Sauber,89.179,Saudi Arabian,2024
+ZHO,18.0,20.0,Kick Sauber,,Saudi Arabian,2024
+STR,19.0,10.0,Aston Martin,88.25,Saudi Arabian,2024
+GAS,20.0,18.0,Alpine,89.479,Saudi Arabian,2024
+SAI,1.0,2.0,Ferrari,76.185,Australian,2024
+LEC,2.0,4.0,Ferrari,76.304,Australian,2024
+NOR,3.0,3.0,McLaren,76.315,Australian,2024
+PIA,4.0,5.0,McLaren,76.572,Australian,2024
+PER,5.0,6.0,Red Bull Racing,76.274,Australian,2024
+STR,6.0,9.0,Aston Martin,76.78,Australian,2024
+TSU,7.0,8.0,RB,76.788,Australian,2024
+ALO,8.0,10.0,Aston Martin,76.71,Australian,2024
+HUL,9.0,16.0,Haas F1 Team,77.976,Australian,2024
+MAG,10.0,14.0,Haas F1 Team,77.427,Australian,2024
+ALB,11.0,12.0,Williams,77.13,Australian,2024
+RIC,12.0,18.0,RB,77.466,Australian,2024
+GAS,13.0,17.0,Alpine,77.982,Australian,2024
+BOT,14.0,13.0,Kick Sauber,77.34,Australian,2024
+ZHO,15.0,19.0,Kick Sauber,78.188,Australian,2024
+OCO,16.0,15.0,Alpine,77.617,Australian,2024
+RUS,17.0,7.0,Mercedes,76.724,Australian,2024
+HAM,18.0,11.0,Mercedes,76.96,Australian,2024
+VER,19.0,1.0,Red Bull Racing,75.915,Australian,2024
+VER,1.0,1.0,Red Bull Racing,88.197,Japanese,2024
+PER,2.0,2.0,Red Bull Racing,88.263,Japanese,2024
+SAI,3.0,4.0,Ferrari,88.682,Japanese,2024
+LEC,4.0,8.0,Ferrari,88.786,Japanese,2024
+NOR,5.0,3.0,McLaren,88.489,Japanese,2024
+ALO,6.0,5.0,Aston Martin,88.686,Japanese,2024
+RUS,7.0,9.0,Mercedes,89.008,Japanese,2024
+PIA,8.0,6.0,McLaren,88.76,Japanese,2024
+HAM,9.0,7.0,Mercedes,88.766,Japanese,2024
+TSU,10.0,10.0,RB,89.413,Japanese,2024
+HUL,11.0,12.0,Haas F1 Team,89.494,Japanese,2024
+STR,12.0,16.0,Aston Martin,90.024,Japanese,2024
+MAG,13.0,18.0,Haas F1 Team,90.131,Japanese,2024
+BOT,14.0,13.0,Kick Sauber,89.593,Japanese,2024
+OCO,15.0,15.0,Alpine,89.811,Japanese,2024
+GAS,16.0,17.0,Alpine,90.119,Japanese,2024
+SAR,17.0,19.0,Williams,90.139,Japanese,2024
+ZHO,18.0,20.0,Kick Sauber,90.143,Japanese,2024
+RIC,19.0,11.0,RB,89.472,Japanese,2024
+ALB,20.0,14.0,Williams,89.714,Japanese,2024
+VER,1.0,1.0,Red Bull Racing,93.66,Chinese,2024
+NOR,2.0,4.0,McLaren,94.165,Chinese,2024
+PER,3.0,2.0,Red Bull Racing,93.982,Chinese,2024
+LEC,4.0,6.0,Ferrari,94.289,Chinese,2024
+SAI,5.0,7.0,Ferrari,94.297,Chinese,2024
+RUS,6.0,8.0,Mercedes,94.433,Chinese,2024
+ALO,7.0,3.0,Aston Martin,94.148,Chinese,2024
+PIA,8.0,5.0,McLaren,94.273,Chinese,2024
+HAM,9.0,18.0,Mercedes,95.573,Chinese,2024
+HUL,10.0,9.0,Haas F1 Team,94.604,Chinese,2024
+OCO,11.0,13.0,Alpine,95.223,Chinese,2024
+ALB,12.0,14.0,Williams,95.241,Chinese,2024
+GAS,13.0,15.0,Alpine,95.287,Chinese,2024
+ZHO,14.0,16.0,Kick Sauber,95.505,Chinese,2024
+STR,15.0,11.0,Aston Martin,94.838,Chinese,2024
+MAG,16.0,17.0,Haas F1 Team,95.516,Chinese,2024
+SAR,17.0,20.0,Williams,96.358,Chinese,2024
+RIC,18.0,12.0,RB,94.934,Chinese,2024
+TSU,19.0,19.0,RB,95.746,Chinese,2024
+BOT,20.0,10.0,Kick Sauber,94.665,Chinese,2024
+NOR,1.0,5.0,McLaren,87.594,Miami,2024
+VER,2.0,1.0,Red Bull Racing,87.241,Miami,2024
+LEC,3.0,2.0,Ferrari,87.382,Miami,2024
+PER,4.0,4.0,Red Bull Racing,87.46,Miami,2024
+SAI,5.0,3.0,Ferrari,87.455,Miami,2024
+HAM,6.0,8.0,Mercedes,87.697,Miami,2024
+TSU,7.0,10.0,RB,88.167,Miami,2024
+RUS,8.0,7.0,Mercedes,88.067,Miami,2024
+ALO,9.0,15.0,Aston Martin,88.427,Miami,2024
+OCO,10.0,13.0,Alpine,88.209,Miami,2024
+HUL,11.0,9.0,Haas F1 Team,88.146,Miami,2024
+GAS,12.0,12.0,Alpine,87.976,Miami,2024
+PIA,13.0,6.0,McLaren,87.675,Miami,2024
+ZHO,14.0,19.0,Kick Sauber,88.824,Miami,2024
+RIC,15.0,20.0,RB,88.617,Miami,2024
+BOT,16.0,16.0,Kick Sauber,88.463,Miami,2024
+STR,17.0,11.0,Aston Martin,88.177,Miami,2024
+ALB,18.0,14.0,Williams,88.343,Miami,2024
+MAG,19.0,18.0,Haas F1 Team,88.619,Miami,2024
+SAR,20.0,17.0,Williams,88.487,Miami,2024
+VER,1.0,1.0,Red Bull Racing,74.746,Emilia Romagna,2024
+NOR,2.0,2.0,McLaren,74.837,Emilia Romagna,2024
+LEC,3.0,3.0,Ferrari,74.97,Emilia Romagna,2024
+PIA,4.0,5.0,McLaren,74.82,Emilia Romagna,2024
+SAI,5.0,4.0,Ferrari,75.233,Emilia Romagna,2024
+HAM,6.0,8.0,Mercedes,75.504,Emilia Romagna,2024
+RUS,7.0,6.0,Mercedes,75.234,Emilia Romagna,2024
+PER,8.0,11.0,Red Bull Racing,75.706,Emilia Romagna,2024
+STR,9.0,13.0,Aston Martin,75.992,Emilia Romagna,2024
+TSU,10.0,7.0,RB,75.358,Emilia Romagna,2024
+HUL,11.0,10.0,Haas F1 Team,75.569,Emilia Romagna,2024
+MAG,12.0,18.0,Haas F1 Team,76.854,Emilia Romagna,2024
+RIC,13.0,9.0,RB,75.674,Emilia Romagna,2024
+OCO,14.0,12.0,Alpine,75.906,Emilia Romagna,2024
+ZHO,15.0,17.0,Kick Sauber,76.834,Emilia Romagna,2024
+GAS,16.0,15.0,Alpine,76.015,Emilia Romagna,2024
+SAR,17.0,19.0,Williams,76.731,Emilia Romagna,2024
+BOT,18.0,16.0,Kick Sauber,76.626,Emilia Romagna,2024
+ALO,19.0,20.0,Aston Martin,76.917,Emilia Romagna,2024
+ALB,20.0,14.0,Williams,76.2,Emilia Romagna,2024
+LEC,1.0,1.0,Ferrari,70.27,Monaco,2024
+PIA,2.0,2.0,McLaren,70.424,Monaco,2024
+SAI,3.0,3.0,Ferrari,70.518,Monaco,2024
+NOR,4.0,4.0,McLaren,70.542,Monaco,2024
+RUS,5.0,5.0,Mercedes,70.543,Monaco,2024
+VER,6.0,6.0,Red Bull Racing,70.567,Monaco,2024
+HAM,7.0,7.0,Mercedes,70.621,Monaco,2024
+TSU,8.0,8.0,RB,70.858,Monaco,2024
+ALB,9.0,9.0,Williams,70.948,Monaco,2024
+GAS,10.0,10.0,Alpine,70.896,Monaco,2024
+ALO,11.0,14.0,Aston Martin,72.019,Monaco,2024
+RIC,12.0,12.0,RB,71.482,Monaco,2024
+BOT,13.0,17.0,Kick Sauber,72.512,Monaco,2024
+STR,14.0,13.0,Aston Martin,71.563,Monaco,2024
+SAR,15.0,15.0,Williams,72.02,Monaco,2024
+ZHO,16.0,18.0,Kick Sauber,73.028,Monaco,2024
+OCO,17.0,11.0,Alpine,71.285,Monaco,2024
+PER,18.0,16.0,Red Bull Racing,72.06,Monaco,2024
+HUL,19.0,19.0,Haas F1 Team,71.44,Monaco,2024
+MAG,20.0,20.0,Haas F1 Team,71.725,Monaco,2024
+VER,1.0,2.0,Red Bull Racing,72.0,Canadian,2024
+NOR,2.0,3.0,McLaren,72.021,Canadian,2024
+RUS,3.0,1.0,Mercedes,71.742,Canadian,2024
+HAM,4.0,7.0,Mercedes,71.979,Canadian,2024
+PIA,5.0,4.0,McLaren,72.103,Canadian,2024
+ALO,6.0,6.0,Aston Martin,72.228,Canadian,2024
+STR,7.0,9.0,Aston Martin,72.659,Canadian,2024
+RIC,8.0,5.0,RB,72.178,Canadian,2024
+GAS,9.0,15.0,Alpine,72.94,Canadian,2024
+OCO,10.0,18.0,Alpine,73.435,Canadian,2024
+HUL,11.0,17.0,Haas F1 Team,73.978,Canadian,2024
+MAG,12.0,14.0,Haas F1 Team,72.916,Canadian,2024
+BOT,13.0,19.0,Kick Sauber,73.366,Canadian,2024
+TSU,14.0,8.0,RB,72.303,Canadian,2024
+ZHO,15.0,20.0,Kick Sauber,74.292,Canadian,2024
+SAI,16.0,12.0,Ferrari,72.728,Canadian,2024
+ALB,17.0,10.0,Williams,72.485,Canadian,2024
+PER,18.0,16.0,Red Bull Racing,73.326,Canadian,2024
+LEC,19.0,11.0,Ferrari,72.691,Canadian,2024
+SAR,20.0,13.0,Williams,72.736,Canadian,2024
+VER,1.0,2.0,Red Bull Racing,71.403,Spanish,2024
+NOR,2.0,1.0,McLaren,71.383,Spanish,2024
+HAM,3.0,3.0,Mercedes,71.701,Spanish,2024
+RUS,4.0,4.0,Mercedes,71.703,Spanish,2024
+LEC,5.0,5.0,Ferrari,71.731,Spanish,2024
+SAI,6.0,6.0,Ferrari,71.736,Spanish,2024
+PIA,7.0,9.0,McLaren,72.011,Spanish,2024
+PER,8.0,11.0,Red Bull Racing,72.054,Spanish,2024
+GAS,9.0,7.0,Alpine,71.857,Spanish,2024
+OCO,10.0,8.0,Alpine,72.109,Spanish,2024
+HUL,11.0,13.0,Haas F1 Team,72.31,Spanish,2024
+ALO,12.0,10.0,Aston Martin,72.128,Spanish,2024
+ZHO,13.0,15.0,Kick Sauber,72.738,Spanish,2024
+STR,14.0,14.0,Aston Martin,72.372,Spanish,2024
+RIC,15.0,18.0,RB,73.075,Spanish,2024
+BOT,16.0,12.0,Kick Sauber,72.227,Spanish,2024
+MAG,17.0,16.0,Haas F1 Team,72.937,Spanish,2024
+ALB,18.0,20.0,Williams,73.153,Spanish,2024
+TSU,19.0,17.0,RB,72.985,Spanish,2024
+SAR,20.0,19.0,Williams,73.509,Spanish,2024
+RUS,1.0,3.0,Mercedes,64.84,Austrian,2024
+PIA,2.0,7.0,McLaren,64.786,Austrian,2024
+SAI,3.0,4.0,Ferrari,64.851,Austrian,2024
+HAM,4.0,5.0,Mercedes,64.903,Austrian,2024
+VER,5.0,1.0,Red Bull Racing,64.314,Austrian,2024
+HUL,6.0,9.0,Haas F1 Team,65.262,Austrian,2024
+PER,7.0,8.0,Red Bull Racing,65.144,Austrian,2024
+MAG,8.0,12.0,Haas F1 Team,65.347,Austrian,2024
+RIC,9.0,11.0,RB,65.289,Austrian,2024
+GAS,10.0,13.0,Alpine,65.335,Austrian,2024
+LEC,11.0,6.0,Ferrari,65.044,Austrian,2024
+OCO,12.0,10.0,Alpine,65.274,Austrian,2024
+STR,13.0,17.0,Aston Martin,65.819,Austrian,2024
+TSU,14.0,14.0,RB,65.412,Austrian,2024
+ALB,15.0,16.0,Williams,65.736,Austrian,2024
+BOT,16.0,18.0,Kick Sauber,65.847,Austrian,2024
+ZHO,17.0,20.0,Kick Sauber,66.061,Austrian,2024
+ALO,18.0,15.0,Aston Martin,65.639,Austrian,2024
+SAR,19.0,19.0,Williams,65.856,Austrian,2024
+NOR,20.0,2.0,McLaren,64.718,Austrian,2024
+HAM,1.0,2.0,Mercedes,85.99,British,2024
+VER,2.0,4.0,Red Bull Racing,86.203,British,2024
+NOR,3.0,3.0,McLaren,86.03,British,2024
+PIA,4.0,5.0,McLaren,86.237,British,2024
+SAI,5.0,7.0,Ferrari,86.509,British,2024
+HUL,6.0,6.0,Haas F1 Team,86.338,British,2024
+STR,7.0,8.0,Aston Martin,86.585,British,2024
+ALO,8.0,10.0,Aston Martin,86.73,British,2024
+ALB,9.0,9.0,Williams,86.64,British,2024
+TSU,10.0,13.0,RB,87.269,British,2024
+SAR,11.0,12.0,Williams,87.175,British,2024
+MAG,12.0,17.0,Haas F1 Team,,British,2024
+RIC,13.0,15.0,RB,87.949,British,2024
+LEC,14.0,11.0,Ferrari,87.097,British,2024
+BOT,15.0,16.0,Kick Sauber,,British,2024
+OCO,16.0,18.0,Alpine,,British,2024
+PER,17.0,20.0,Red Bull Racing,,British,2024
+ZHO,18.0,14.0,Kick Sauber,87.867,British,2024
+RUS,19.0,1.0,Mercedes,85.819,British,2024
+GAS,20.0,19.0,Alpine,,British,2024
+PIA,1.0,2.0,McLaren,75.249,Hungarian,2024
+NOR,2.0,1.0,McLaren,75.227,Hungarian,2024
+HAM,3.0,5.0,Mercedes,75.854,Hungarian,2024
+LEC,4.0,6.0,Ferrari,75.891,Hungarian,2024
+VER,5.0,3.0,Red Bull Racing,75.273,Hungarian,2024
+SAI,6.0,4.0,Ferrari,75.696,Hungarian,2024
+PER,7.0,16.0,Red Bull Racing,77.886,Hungarian,2024
+RUS,8.0,17.0,Mercedes,77.968,Hungarian,2024
+TSU,9.0,10.0,RB,76.121,Hungarian,2024
+STR,10.0,8.0,Aston Martin,76.075,Hungarian,2024
+ALO,11.0,7.0,Aston Martin,76.043,Hungarian,2024
+RIC,12.0,9.0,RB,76.202,Hungarian,2024
+HUL,13.0,11.0,Haas F1 Team,76.317,Hungarian,2024
+ALB,14.0,13.0,Williams,76.429,Hungarian,2024
+MAG,15.0,15.0,Haas F1 Team,76.548,Hungarian,2024
+BOT,16.0,12.0,Kick Sauber,76.384,Hungarian,2024
+SAR,17.0,14.0,Williams,76.543,Hungarian,2024
+OCO,18.0,19.0,Alpine,78.049,Hungarian,2024
+ZHO,19.0,18.0,Kick Sauber,78.037,Hungarian,2024
+GAS,20.0,20.0,Alpine,78.166,Hungarian,2024
+HAM,1.0,3.0,Mercedes,113.835,Belgian,2024
+PIA,2.0,5.0,McLaren,114.027,Belgian,2024
+LEC,3.0,1.0,Ferrari,113.754,Belgian,2024
+VER,4.0,11.0,Red Bull Racing,113.159,Belgian,2024
+NOR,5.0,4.0,McLaren,113.981,Belgian,2024
+SAI,6.0,7.0,Ferrari,114.112,Belgian,2024
+PER,7.0,2.0,Red Bull Racing,113.765,Belgian,2024
+ALO,8.0,8.0,Aston Martin,114.258,Belgian,2024
+OCO,9.0,9.0,Alpine,114.46,Belgian,2024
+RIC,10.0,13.0,RB,114.682,Belgian,2024
+STR,11.0,15.0,Aston Martin,115.716,Belgian,2024
+ALB,12.0,10.0,Williams,114.473,Belgian,2024
+GAS,13.0,12.0,Alpine,114.635,Belgian,2024
+MAG,14.0,17.0,Haas F1 Team,116.5,Belgian,2024
+BOT,15.0,14.0,Kick Sauber,114.764,Belgian,2024
+TSU,16.0,20.0,RB,116.593,Belgian,2024
+SAR,17.0,18.0,Williams,117.23,Belgian,2024
+HUL,18.0,16.0,Haas F1 Team,116.308,Belgian,2024
+ZHO,19.0,19.0,Kick Sauber,117.775,Belgian,2024
+RUS,20.0,6.0,Mercedes,114.095,Belgian,2024
+NOR,1.0,1.0,McLaren,69.673,Dutch,2024
+VER,2.0,2.0,Red Bull Racing,70.029,Dutch,2024
+LEC,3.0,6.0,Ferrari,70.582,Dutch,2024
+PIA,4.0,3.0,McLaren,70.172,Dutch,2024
+SAI,5.0,10.0,Ferrari,70.914,Dutch,2024
+PER,6.0,5.0,Red Bull Racing,70.416,Dutch,2024
+RUS,7.0,4.0,Mercedes,70.244,Dutch,2024
+HAM,8.0,14.0,Mercedes,70.948,Dutch,2024
+GAS,9.0,9.0,Alpine,70.815,Dutch,2024
+ALO,10.0,7.0,Aston Martin,70.633,Dutch,2024
+HUL,11.0,12.0,Haas F1 Team,71.215,Dutch,2024
+RIC,12.0,13.0,RB,71.943,Dutch,2024
+STR,13.0,8.0,Aston Martin,70.661,Dutch,2024
+ALB,14.0,19.0,Williams,70.653,Dutch,2024
+OCO,15.0,15.0,Alpine,71.995,Dutch,2024
+SAR,16.0,18.0,Williams,,Dutch,2024
+TSU,17.0,11.0,RB,70.955,Dutch,2024
+MAG,18.0,20.0,Haas F1 Team,71.295,Dutch,2024
+BOT,19.0,16.0,Kick Sauber,72.168,Dutch,2024
+ZHO,20.0,17.0,Kick Sauber,73.261,Dutch,2024
+LEC,1.0,4.0,Ferrari,79.461,Italian,2024
+PIA,2.0,2.0,McLaren,79.436,Italian,2024
+NOR,3.0,1.0,McLaren,79.327,Italian,2024
+SAI,4.0,5.0,Ferrari,79.467,Italian,2024
+HAM,5.0,6.0,Mercedes,79.513,Italian,2024
+VER,6.0,7.0,Red Bull Racing,79.662,Italian,2024
+RUS,7.0,3.0,Mercedes,79.44,Italian,2024
+PER,8.0,8.0,Red Bull Racing,80.062,Italian,2024
+ALB,9.0,9.0,Williams,80.299,Italian,2024
+MAG,10.0,13.0,Haas F1 Team,80.698,Italian,2024
+ALO,11.0,11.0,Aston Martin,80.421,Italian,2024
+COL,12.0,18.0,Williams,81.061,Italian,2024
+RIC,13.0,12.0,RB,80.479,Italian,2024
+OCO,14.0,15.0,Alpine,80.764,Italian,2024
+GAS,15.0,14.0,Alpine,80.738,Italian,2024
+BOT,16.0,19.0,Kick Sauber,81.101,Italian,2024
+HUL,17.0,10.0,Haas F1 Team,80.339,Italian,2024
+ZHO,18.0,20.0,Kick Sauber,81.445,Italian,2024
+STR,19.0,17.0,Aston Martin,81.013,Italian,2024
+TSU,20.0,16.0,RB,80.945,Italian,2024
+PIA,1.0,2.0,McLaren,101.686,Azerbaijan,2024
+LEC,2.0,1.0,Ferrari,101.365,Azerbaijan,2024
+RUS,3.0,5.0,Mercedes,101.874,Azerbaijan,2024
+NOR,4.0,15.0,McLaren,103.609,Azerbaijan,2024
+VER,5.0,6.0,Red Bull Racing,102.023,Azerbaijan,2024
+ALO,6.0,7.0,Aston Martin,102.369,Azerbaijan,2024
+ALB,7.0,9.0,Williams,102.84,Azerbaijan,2024
+COL,8.0,8.0,Williams,102.473,Azerbaijan,2024
+HAM,9.0,19.0,Mercedes,102.289,Azerbaijan,2024
+BEA,10.0,10.0,Haas F1 Team,102.968,Azerbaijan,2024
+HUL,11.0,12.0,Haas F1 Team,103.101,Azerbaijan,2024
+GAS,12.0,18.0,Alpine,103.088,Azerbaijan,2024
+RIC,13.0,14.0,RB,103.547,Azerbaijan,2024
+ZHO,14.0,17.0,Kick Sauber,104.246,Azerbaijan,2024
+OCO,15.0,20.0,Alpine,104.504,Azerbaijan,2024
+BOT,16.0,16.0,Kick Sauber,103.618,Azerbaijan,2024
+PER,17.0,4.0,Red Bull Racing,101.813,Azerbaijan,2024
+SAI,18.0,3.0,Ferrari,101.805,Azerbaijan,2024
+STR,19.0,13.0,Aston Martin,103.37,Azerbaijan,2024
+TSU,20.0,11.0,RB,103.035,Azerbaijan,2024
+NOR,1.0,1.0,McLaren,89.525,Singapore,2024
+VER,2.0,2.0,Red Bull Racing,89.68,Singapore,2024
+PIA,3.0,5.0,McLaren,89.64,Singapore,2024
+RUS,4.0,4.0,Mercedes,89.867,Singapore,2024
+LEC,5.0,9.0,Ferrari,89.747,Singapore,2024
+HAM,6.0,3.0,Mercedes,89.841,Singapore,2024
+SAI,7.0,10.0,Ferrari,90.108,Singapore,2024
+ALO,8.0,7.0,Aston Martin,90.214,Singapore,2024
+HUL,9.0,6.0,Haas F1 Team,90.115,Singapore,2024
+PER,10.0,13.0,Red Bull Racing,90.579,Singapore,2024
+COL,11.0,12.0,Williams,90.481,Singapore,2024
+TSU,12.0,8.0,RB,90.289,Singapore,2024
+OCO,13.0,15.0,Alpine,90.769,Singapore,2024
+STR,14.0,17.0,Aston Martin,91.094,Singapore,2024
+ZHO,15.0,20.0,Kick Sauber,92.054,Singapore,2024
+BOT,16.0,19.0,Kick Sauber,91.572,Singapore,2024
+GAS,17.0,18.0,Alpine,91.312,Singapore,2024
+RIC,18.0,16.0,RB,91.085,Singapore,2024
+MAG,19.0,14.0,Haas F1 Team,90.653,Singapore,2024
+ALB,20.0,11.0,Williams,90.474,Singapore,2024
+LEC,1.0,4.0,Ferrari,92.74,United States,2024
+SAI,2.0,3.0,Ferrari,92.652,United States,2024
+VER,3.0,2.0,Red Bull Racing,92.361,United States,2024
+NOR,4.0,1.0,McLaren,92.33,United States,2024
+PIA,5.0,5.0,McLaren,92.95,United States,2024
+RUS,6.0,20.0,Mercedes,92.974,United States,2024
+PER,7.0,9.0,Red Bull Racing,93.02,United States,2024
+HUL,8.0,11.0,Haas F1 Team,93.544,United States,2024
+LAW,9.0,19.0,RB,93.339,United States,2024
+COL,10.0,15.0,Williams,94.062,United States,2024
+MAG,11.0,8.0,Haas F1 Team,93.474,United States,2024
+GAS,12.0,6.0,Alpine,93.018,United States,2024
+ALO,13.0,7.0,Aston Martin,93.309,United States,2024
+TSU,14.0,10.0,RB,93.506,United States,2024
+STR,15.0,13.0,Aston Martin,93.759,United States,2024
+ALB,16.0,14.0,Williams,94.051,United States,2024
+BOT,17.0,16.0,Kick Sauber,94.152,United States,2024
+OCO,18.0,12.0,Alpine,93.597,United States,2024
+ZHO,19.0,18.0,Kick Sauber,94.228,United States,2024
+HAM,20.0,17.0,Mercedes,94.154,United States,2024
+SAI,1.0,1.0,Ferrari,75.946,Mexico City,2024
+NOR,2.0,3.0,McLaren,76.26,Mexico City,2024
+LEC,3.0,4.0,Ferrari,76.265,Mexico City,2024
+HAM,4.0,6.0,Mercedes,76.651,Mexico City,2024
+RUS,5.0,5.0,Mercedes,76.356,Mexico City,2024
+VER,6.0,2.0,Red Bull Racing,76.171,Mexico City,2024
+MAG,7.0,7.0,Haas F1 Team,76.886,Mexico City,2024
+PIA,8.0,17.0,McLaren,77.597,Mexico City,2024
+HUL,9.0,10.0,Haas F1 Team,76.995,Mexico City,2024
+GAS,10.0,8.0,Alpine,76.892,Mexico City,2024
+STR,11.0,14.0,Aston Martin,77.294,Mexico City,2024
+COL,12.0,16.0,Williams,77.558,Mexico City,2024
+OCO,13.0,0.0,Alpine,77.617,Mexico City,2024
+BOT,14.0,15.0,Kick Sauber,77.393,Mexico City,2024
+ZHO,15.0,19.0,Kick Sauber,78.072,Mexico City,2024
+LAW,16.0,12.0,RB,77.162,Mexico City,2024
+PER,17.0,18.0,Red Bull Racing,77.611,Mexico City,2024
+ALO,18.0,13.0,Aston Martin,77.168,Mexico City,2024
+ALB,19.0,9.0,Williams,76.988,Mexico City,2024
+TSU,20.0,11.0,RB,77.129,Mexico City,2024
+VER,1.0,17.0,Red Bull Racing,87.771,São Paulo,2024
+OCO,2.0,4.0,Alpine,84.475,São Paulo,2024
+GAS,3.0,13.0,Alpine,,São Paulo,2024
+RUS,4.0,2.0,Mercedes,83.578,São Paulo,2024
+LEC,5.0,6.0,Ferrari,84.525,São Paulo,2024
+NOR,6.0,1.0,McLaren,83.405,São Paulo,2024
+TSU,7.0,3.0,RB,84.111,São Paulo,2024
+PIA,8.0,8.0,McLaren,84.686,São Paulo,2024
+LAW,9.0,5.0,RB,84.484,São Paulo,2024
+HAM,10.0,14.0,Mercedes,,São Paulo,2024
+PER,11.0,12.0,Red Bull Racing,88.158,São Paulo,2024
+BEA,12.0,15.0,Haas F1 Team,,São Paulo,2024
+BOT,13.0,11.0,Kick Sauber,86.472,São Paulo,2024
+ALO,14.0,9.0,Aston Martin,85.035,São Paulo,2024
+ZHO,15.0,19.0,Kick Sauber,,São Paulo,2024
+SAI,16.0,20.0,Ferrari,,São Paulo,2024
+COL,17.0,16.0,Williams,,São Paulo,2024
+ALB,18.0,7.0,Williams,84.657,São Paulo,2024
+STR,19.0,10.0,Aston Martin,86.334,São Paulo,2024
+HUL,20.0,18.0,Haas F1 Team,,São Paulo,2024
+RUS,1.0,1.0,Mercedes,92.312,Las Vegas,2024
+HAM,2.0,10.0,Mercedes,92.567,Las Vegas,2024
+SAI,3.0,2.0,Ferrari,92.41,Las Vegas,2024
+LEC,4.0,4.0,Ferrari,92.783,Las Vegas,2024
+VER,5.0,5.0,Red Bull Racing,92.797,Las Vegas,2024
+NOR,6.0,6.0,McLaren,93.008,Las Vegas,2024
+PIA,7.0,8.0,McLaren,93.024,Las Vegas,2024
+HUL,8.0,9.0,Haas F1 Team,93.062,Las Vegas,2024
+TSU,9.0,7.0,RB,93.029,Las Vegas,2024
+PER,10.0,15.0,Red Bull Racing,94.155,Las Vegas,2024
+ALO,11.0,16.0,Aston Martin,94.258,Las Vegas,2024
+MAG,12.0,12.0,Haas F1 Team,93.297,Las Vegas,2024
+ZHO,13.0,13.0,Kick Sauber,93.566,Las Vegas,2024
+COL,14.0,20.0,Williams,93.746,Las Vegas,2024
+STR,15.0,18.0,Aston Martin,94.484,Las Vegas,2024
+LAW,16.0,14.0,RB,94.087,Las Vegas,2024
+OCO,17.0,11.0,Alpine,93.221,Las Vegas,2024
+BOT,18.0,19.0,Kick Sauber,94.43,Las Vegas,2024
+ALB,19.0,17.0,Williams,94.425,Las Vegas,2024
+GAS,20.0,3.0,Alpine,92.664,Las Vegas,2024
+VER,1.0,2.0,Red Bull Racing,80.52,Qatar,2024
+LEC,2.0,5.0,Ferrari,80.852,Qatar,2024
+PIA,3.0,4.0,McLaren,80.829,Qatar,2024
+RUS,4.0,1.0,Mercedes,80.575,Qatar,2024
+GAS,5.0,11.0,Alpine,81.437,Qatar,2024
+SAI,6.0,7.0,Ferrari,81.041,Qatar,2024
+ALO,7.0,8.0,Aston Martin,81.208,Qatar,2024
+ZHO,8.0,12.0,Kick Sauber,81.501,Qatar,2024
+MAG,9.0,10.0,Haas F1 Team,81.387,Qatar,2024
+NOR,10.0,3.0,McLaren,80.772,Qatar,2024
+BOT,11.0,13.0,Kick Sauber,81.731,Qatar,2024
+HAM,12.0,6.0,Mercedes,81.011,Qatar,2024
+TSU,13.0,14.0,RB,81.771,Qatar,2024
+LAW,14.0,17.0,RB,82.411,Qatar,2024
+ALB,15.0,16.0,Williams,82.39,Qatar,2024
+HUL,16.0,18.0,Haas F1 Team,82.442,Qatar,2024
+PER,17.0,9.0,Red Bull Racing,81.425,Qatar,2024
+STR,18.0,15.0,Aston Martin,81.911,Qatar,2024
+COL,19.0,19.0,Williams,82.594,Qatar,2024
+OCO,20.0,20.0,Alpine,82.714,Qatar,2024
+NOR,1.0,1.0,McLaren,82.595,Abu Dhabi,2024
+SAI,2.0,3.0,Ferrari,82.824,Abu Dhabi,2024
+LEC,3.0,19.0,Ferrari,82.98,Abu Dhabi,2024
+HAM,4.0,16.0,Mercedes,83.887,Abu Dhabi,2024
+RUS,5.0,6.0,Mercedes,83.132,Abu Dhabi,2024
+VER,6.0,4.0,Red Bull Racing,82.945,Abu Dhabi,2024
+GAS,7.0,5.0,Alpine,82.984,Abu Dhabi,2024
+HUL,8.0,7.0,Haas F1 Team,82.886,Abu Dhabi,2024
+ALO,9.0,8.0,Aston Martin,83.196,Abu Dhabi,2024
+PIA,10.0,2.0,McLaren,82.804,Abu Dhabi,2024
+ALB,11.0,18.0,Williams,83.821,Abu Dhabi,2024
+TSU,12.0,11.0,RB,83.419,Abu Dhabi,2024
+ZHO,13.0,15.0,Kick Sauber,83.88,Abu Dhabi,2024
+STR,14.0,13.0,Aston Martin,83.729,Abu Dhabi,2024
+DOO,15.0,17.0,Alpine,84.105,Abu Dhabi,2024
+MAG,16.0,14.0,Haas F1 Team,83.632,Abu Dhabi,2024
+LAW,17.0,12.0,RB,83.472,Abu Dhabi,2024
+BOT,18.0,9.0,Kick Sauber,83.204,Abu Dhabi,2024
+COL,19.0,20.0,Williams,83.912,Abu Dhabi,2024
+PER,20.0,10.0,Red Bull Racing,83.264,Abu Dhabi,2024
+NOR,1.0,1.0,McLaren,75.096,Australian,2025
+VER,2.0,3.0,Red Bull Racing,75.481,Australian,2025
+RUS,3.0,4.0,Mercedes,75.546,Australian,2025
+ANT,4.0,16.0,Mercedes,76.525,Australian,2025
+ALB,5.0,6.0,Williams,75.737,Australian,2025
+STR,6.0,13.0,Aston Martin,76.369,Australian,2025
+HUL,7.0,17.0,Kick Sauber,76.579,Australian,2025
+LEC,8.0,7.0,Ferrari,75.755,Australian,2025
+PIA,9.0,2.0,McLaren,75.18,Australian,2025
+HAM,10.0,8.0,Ferrari,75.919,Australian,2025
+GAS,11.0,9.0,Alpine,75.98,Australian,2025
+TSU,12.0,5.0,Racing Bulls,75.67,Australian,2025
+OCO,13.0,19.0,Haas F1 Team,77.147,Australian,2025
+BEA,14.0,20.0,Haas F1 Team,,Australian,2025
+LAW,15.0,18.0,Red Bull Racing,77.094,Australian,2025
+BOR,16.0,15.0,Kick Sauber,76.516,Australian,2025
+ALO,17.0,12.0,Aston Martin,76.288,Australian,2025
+SAI,18.0,10.0,Williams,75.931,Australian,2025
+DOO,19.0,14.0,Alpine,76.315,Australian,2025
+HAD,20.0,11.0,Racing Bulls,76.175,Australian,2025
+PIA,1.0,1.0,McLaren,90.641,Chinese,2025
+NOR,2.0,3.0,McLaren,90.787,Chinese,2025
+RUS,3.0,2.0,Mercedes,90.723,Chinese,2025
+VER,4.0,4.0,Red Bull Racing,90.817,Chinese,2025
+OCO,5.0,11.0,Haas F1 Team,91.625,Chinese,2025
+ANT,6.0,8.0,Mercedes,91.103,Chinese,2025
+ALB,7.0,10.0,Williams,91.503,Chinese,2025
+BEA,8.0,17.0,Haas F1 Team,92.018,Chinese,2025
+STR,9.0,14.0,Aston Martin,91.773,Chinese,2025
+SAI,10.0,15.0,Williams,91.628,Chinese,2025
+HAD,11.0,7.0,Racing Bulls,91.079,Chinese,2025
+LAW,12.0,20.0,Red Bull Racing,92.174,Chinese,2025
+DOO,13.0,18.0,Alpine,92.092,Chinese,2025
+BOR,14.0,19.0,Kick Sauber,92.141,Chinese,2025
+HUL,15.0,12.0,Kick Sauber,91.632,Chinese,2025
+TSU,16.0,9.0,Racing Bulls,91.238,Chinese,2025
+ALO,17.0,13.0,Aston Martin,91.688,Chinese,2025
+LEC,18.0,6.0,Ferrari,91.021,Chinese,2025
+HAM,19.0,5.0,Ferrari,90.927,Chinese,2025
+GAS,20.0,16.0,Alpine,91.992,Chinese,2025
+VER,1.0,1.0,Red Bull Racing,86.983,Japanese,2025
+NOR,2.0,2.0,McLaren,86.995,Japanese,2025
+PIA,3.0,3.0,McLaren,87.027,Japanese,2025
+LEC,4.0,4.0,Ferrari,87.299,Japanese,2025
+RUS,5.0,5.0,Mercedes,87.318,Japanese,2025
+ANT,6.0,6.0,Mercedes,87.555,Japanese,2025
+HAM,7.0,8.0,Ferrari,87.61,Japanese,2025
+HAD,8.0,7.0,Racing Bulls,87.569,Japanese,2025
+ALB,9.0,9.0,Williams,87.615,Japanese,2025
+BEA,10.0,10.0,Haas F1 Team,87.711,Japanese,2025
+ALO,11.0,12.0,Aston Martin,87.897,Japanese,2025
+TSU,12.0,14.0,Red Bull Racing,87.967,Japanese,2025
+GAS,13.0,11.0,Alpine,87.822,Japanese,2025
+SAI,14.0,15.0,Williams,87.836,Japanese,2025
+DOO,15.0,19.0,Alpine,88.877,Japanese,2025
+HUL,16.0,16.0,Kick Sauber,88.57,Japanese,2025
+LAW,17.0,13.0,Racing Bulls,87.906,Japanese,2025
+OCO,18.0,18.0,Haas F1 Team,88.696,Japanese,2025
+BOR,19.0,17.0,Kick Sauber,88.622,Japanese,2025
+STR,20.0,20.0,Aston Martin,89.271,Japanese,2025
+PIA,1.0,1.0,McLaren,89.841,Bahrain,2025
+RUS,2.0,3.0,Mercedes,90.009,Bahrain,2025
+NOR,3.0,6.0,McLaren,90.267,Bahrain,2025
+LEC,4.0,2.0,Ferrari,90.175,Bahrain,2025
+HAM,5.0,9.0,Ferrari,90.772,Bahrain,2025
+VER,6.0,7.0,Red Bull Racing,90.423,Bahrain,2025
+GAS,7.0,4.0,Alpine,90.216,Bahrain,2025
+OCO,8.0,14.0,Haas F1 Team,91.594,Bahrain,2025
+TSU,9.0,10.0,Red Bull Racing,91.228,Bahrain,2025
+BEA,10.0,20.0,Haas F1 Team,92.373,Bahrain,2025
+ANT,11.0,5.0,Mercedes,90.213,Bahrain,2025
+ALB,12.0,15.0,Williams,92.04,Bahrain,2025
+HAD,13.0,12.0,Racing Bulls,91.271,Bahrain,2025
+DOO,14.0,11.0,Alpine,91.245,Bahrain,2025
+ALO,15.0,13.0,Aston Martin,91.634,Bahrain,2025
+LAW,16.0,17.0,Racing Bulls,92.165,Bahrain,2025
+STR,17.0,19.0,Aston Martin,92.283,Bahrain,2025
+BOR,18.0,18.0,Kick Sauber,92.186,Bahrain,2025
+SAI,19.0,8.0,Williams,90.68,Bahrain,2025
+HUL,20.0,16.0,Kick Sauber,91.693,Bahrain,2025
+PIA,1.0,2.0,McLaren,87.304,Saudi Arabian,2025
+VER,2.0,1.0,Red Bull Racing,87.294,Saudi Arabian,2025
+LEC,3.0,4.0,Ferrari,87.67,Saudi Arabian,2025
+NOR,4.0,10.0,McLaren,87.481,Saudi Arabian,2025
+RUS,5.0,3.0,Mercedes,87.407,Saudi Arabian,2025
+ANT,6.0,5.0,Mercedes,87.798,Saudi Arabian,2025
+HAM,7.0,7.0,Ferrari,88.102,Saudi Arabian,2025
+SAI,8.0,6.0,Williams,88.024,Saudi Arabian,2025
+ALB,9.0,11.0,Williams,88.109,Saudi Arabian,2025
+HAD,10.0,14.0,Racing Bulls,88.418,Saudi Arabian,2025
+ALO,11.0,13.0,Aston Martin,88.303,Saudi Arabian,2025
+LAW,12.0,12.0,Racing Bulls,88.191,Saudi Arabian,2025
+BEA,13.0,15.0,Haas F1 Team,88.536,Saudi Arabian,2025
+OCO,14.0,19.0,Haas F1 Team,89.092,Saudi Arabian,2025
+HUL,15.0,18.0,Kick Sauber,88.782,Saudi Arabian,2025
+STR,16.0,16.0,Aston Martin,88.645,Saudi Arabian,2025
+DOO,17.0,17.0,Alpine,88.739,Saudi Arabian,2025
+BOR,18.0,20.0,Kick Sauber,89.462,Saudi Arabian,2025
+TSU,19.0,8.0,Red Bull Racing,87.99,Saudi Arabian,2025
+GAS,20.0,9.0,Alpine,88.025,Saudi Arabian,2025
+VER,1.0,2.0,Red Bull Racing,74.704,Emilia Romagna,2025
+NOR,2.0,4.0,McLaren,74.962,Emilia Romagna,2025
+PIA,3.0,1.0,McLaren,74.67,Emilia Romagna,2025
+HAM,4.0,12.0,Ferrari,75.765,Emilia Romagna,2025
+ALB,5.0,7.0,Williams,75.473,Emilia Romagna,2025
+LEC,6.0,11.0,Ferrari,75.604,Emilia Romagna,2025
+RUS,7.0,3.0,Mercedes,74.807,Emilia Romagna,2025
+SAI,8.0,6.0,Williams,75.198,Emilia Romagna,2025
+HAD,9.0,9.0,Racing Bulls,75.51,Emilia Romagna,2025
+TSU,10.0,20.0,Red Bull Racing,,Emilia Romagna,2025
+ALO,11.0,5.0,Aston Martin,75.431,Emilia Romagna,2025
+HUL,12.0,17.0,Kick Sauber,76.518,Emilia Romagna,2025
+GAS,13.0,10.0,Alpine,75.505,Emilia Romagna,2025
+LAW,14.0,15.0,Racing Bulls,76.379,Emilia Romagna,2025
+STR,15.0,8.0,Aston Martin,75.497,Emilia Romagna,2025
+COL,16.0,16.0,Alpine,76.256,Emilia Romagna,2025
+BEA,17.0,19.0,Haas F1 Team,76.077,Emilia Romagna,2025
+BOR,18.0,14.0,Kick Sauber,76.26,Emilia Romagna,2025
+ANT,19.0,13.0,Mercedes,75.772,Emilia Romagna,2025
+OCO,20.0,18.0,Haas F1 Team,76.613,Emilia Romagna,2025
+NOR,1.0,1.0,McLaren,69.954,Monaco,2025
+LEC,2.0,2.0,Ferrari,70.063,Monaco,2025
+PIA,3.0,3.0,McLaren,70.129,Monaco,2025
+VER,4.0,4.0,Red Bull Racing,70.669,Monaco,2025
+HAM,5.0,7.0,Ferrari,70.382,Monaco,2025
+HAD,6.0,5.0,Racing Bulls,70.923,Monaco,2025
+OCO,7.0,8.0,Haas F1 Team,70.942,Monaco,2025
+LAW,8.0,9.0,Racing Bulls,71.129,Monaco,2025
+ALB,9.0,10.0,Williams,70.732,Monaco,2025
+SAI,10.0,11.0,Williams,71.362,Monaco,2025
+RUS,11.0,14.0,Mercedes,71.507,Monaco,2025
+BEA,12.0,20.0,Haas F1 Team,71.979,Monaco,2025
+COL,13.0,18.0,Alpine,72.597,Monaco,2025
+BOR,14.0,16.0,Kick Sauber,71.902,Monaco,2025
+STR,15.0,19.0,Aston Martin,72.563,Monaco,2025
+HUL,16.0,13.0,Kick Sauber,71.596,Monaco,2025
+TSU,17.0,12.0,Red Bull Racing,71.415,Monaco,2025
+ANT,18.0,15.0,Mercedes,71.88,Monaco,2025
+ALO,19.0,6.0,Aston Martin,70.924,Monaco,2025
+GAS,20.0,17.0,Alpine,71.994,Monaco,2025
+PIA,1.0,1.0,McLaren,71.546,Spanish,2025
+NOR,2.0,2.0,McLaren,71.755,Spanish,2025
+LEC,3.0,7.0,Ferrari,72.131,Spanish,2025
+RUS,4.0,4.0,Mercedes,71.848,Spanish,2025
+HUL,5.0,15.0,Kick Sauber,73.19,Spanish,2025
+HAM,6.0,5.0,Ferrari,72.045,Spanish,2025
+HAD,7.0,9.0,Racing Bulls,72.252,Spanish,2025
+GAS,8.0,8.0,Alpine,72.199,Spanish,2025
+ALO,9.0,10.0,Aston Martin,72.284,Spanish,2025
+VER,10.0,3.0,Red Bull Racing,71.848,Spanish,2025
+LAW,11.0,13.0,Racing Bulls,72.763,Spanish,2025
+BOR,12.0,12.0,Kick Sauber,72.756,Spanish,2025
+TSU,13.0,19.0,Red Bull Racing,73.385,Spanish,2025
+SAI,14.0,17.0,Williams,73.203,Spanish,2025
+COL,15.0,18.0,Alpine,73.334,Spanish,2025
+OCO,16.0,16.0,Haas F1 Team,73.201,Spanish,2025
+BEA,17.0,14.0,Haas F1 Team,73.074,Spanish,2025
+ANT,18.0,6.0,Mercedes,72.111,Spanish,2025
+ALB,19.0,11.0,Williams,72.641,Spanish,2025
+RUS,1.0,1.0,Mercedes,70.899,Canadian,2025
+VER,2.0,2.0,Red Bull Racing,71.059,Canadian,2025
+ANT,3.0,4.0,Mercedes,71.391,Canadian,2025
+PIA,4.0,3.0,McLaren,71.12,Canadian,2025
+LEC,5.0,8.0,Ferrari,71.626,Canadian,2025
+HAM,6.0,5.0,Ferrari,71.526,Canadian,2025
+ALO,7.0,6.0,Aston Martin,71.586,Canadian,2025
+HUL,8.0,11.0,Kick Sauber,72.183,Canadian,2025
+OCO,9.0,14.0,Haas F1 Team,72.378,Canadian,2025
+SAI,10.0,16.0,Williams,72.398,Canadian,2025
+BEA,11.0,13.0,Haas F1 Team,72.306,Canadian,2025
+TSU,12.0,18.0,Red Bull Racing,72.102,Canadian,2025
+COL,13.0,10.0,Alpine,72.142,Canadian,2025
+BOR,14.0,15.0,Kick Sauber,72.385,Canadian,2025
+GAS,15.0,20.0,Alpine,72.667,Canadian,2025
+HAD,16.0,12.0,Racing Bulls,71.867,Canadian,2025
+STR,17.0,17.0,Aston Martin,72.517,Canadian,2025
+NOR,18.0,7.0,McLaren,71.599,Canadian,2025
+LAW,19.0,19.0,Racing Bulls,72.525,Canadian,2025
+ALB,20.0,9.0,Williams,71.892,Canadian,2025
+NOR,1.0,1.0,McLaren,63.971,Austrian,2025
+PIA,2.0,3.0,McLaren,64.554,Austrian,2025
+LEC,3.0,2.0,Ferrari,64.492,Austrian,2025
+HAM,4.0,4.0,Ferrari,64.582,Austrian,2025
+RUS,5.0,5.0,Mercedes,64.763,Austrian,2025
+LAW,6.0,6.0,Racing Bulls,64.926,Austrian,2025
+ALO,7.0,11.0,Aston Martin,65.128,Austrian,2025
+BOR,8.0,8.0,Kick Sauber,64.846,Austrian,2025
+HUL,9.0,20.0,Kick Sauber,65.606,Austrian,2025
+OCO,10.0,17.0,Haas F1 Team,65.364,Austrian,2025
+BEA,11.0,15.0,Haas F1 Team,65.218,Austrian,2025
+HAD,12.0,13.0,Racing Bulls,65.063,Austrian,2025
+GAS,13.0,10.0,Alpine,64.846,Austrian,2025
+STR,14.0,16.0,Aston Martin,65.329,Austrian,2025
+COL,15.0,14.0,Alpine,65.278,Austrian,2025
+TSU,16.0,18.0,Red Bull Racing,65.369,Austrian,2025
+ALB,17.0,12.0,Williams,65.143,Austrian,2025
+VER,18.0,7.0,Red Bull Racing,64.836,Austrian,2025
+ANT,19.0,9.0,Mercedes,65.052,Austrian,2025
+SAI,20.0,19.0,Williams,65.582,Austrian,2025
+NOR,1.0,3.0,McLaren,85.01,British,2025
+PIA,2.0,2.0,McLaren,84.995,British,2025
+HUL,3.0,19.0,Kick Sauber,86.574,British,2025
+HAM,4.0,5.0,Ferrari,85.084,British,2025
+VER,5.0,1.0,Red Bull Racing,84.892,British,2025
+GAS,6.0,8.0,Alpine,85.711,British,2025
+STR,7.0,17.0,Aston Martin,86.504,British,2025
+ALB,8.0,13.0,Williams,85.889,British,2025
+ALO,9.0,7.0,Aston Martin,85.593,British,2025
+RUS,10.0,4.0,Mercedes,85.029,British,2025
+BEA,11.0,18.0,Haas F1 Team,85.471,British,2025
+SAI,12.0,9.0,Williams,85.746,British,2025
+OCO,13.0,14.0,Haas F1 Team,85.95,British,2025
+LEC,14.0,6.0,Ferrari,85.121,British,2025
+TSU,15.0,11.0,Red Bull Racing,85.826,British,2025
+ANT,16.0,10.0,Mercedes,85.374,British,2025
+HAD,17.0,12.0,Racing Bulls,85.864,British,2025
+BOR,18.0,16.0,Kick Sauber,86.446,British,2025
+LAW,19.0,15.0,Racing Bulls,86.44,British,2025
+COL,20.0,20.0,Alpine,87.06,British,2025
+PIA,1.0,2.0,McLaren,100.626,Belgian,2025
+NOR,2.0,1.0,McLaren,100.562,Belgian,2025
+LEC,3.0,3.0,Ferrari,100.9,Belgian,2025
+VER,4.0,4.0,Red Bull Racing,100.903,Belgian,2025
+RUS,5.0,6.0,Mercedes,101.254,Belgian,2025
+ALB,6.0,5.0,Williams,101.201,Belgian,2025
+HAM,7.0,18.0,Ferrari,101.664,Belgian,2025
+LAW,8.0,9.0,Racing Bulls,101.297,Belgian,2025
+BOR,9.0,10.0,Kick Sauber,101.336,Belgian,2025
+GAS,10.0,13.0,Alpine,101.633,Belgian,2025
+BEA,11.0,12.0,Haas F1 Team,101.617,Belgian,2025
+HUL,12.0,14.0,Kick Sauber,101.707,Belgian,2025
+TSU,13.0,7.0,Red Bull Racing,101.245,Belgian,2025
+STR,14.0,16.0,Aston Martin,102.502,Belgian,2025
+OCO,15.0,11.0,Haas F1 Team,101.525,Belgian,2025
+ANT,16.0,19.0,Mercedes,102.139,Belgian,2025
+ALO,17.0,20.0,Aston Martin,102.385,Belgian,2025
+SAI,18.0,17.0,Williams,101.691,Belgian,2025
+COL,19.0,15.0,Alpine,102.022,Belgian,2025
+HAD,20.0,8.0,Racing Bulls,101.281,Belgian,2025
+NOR,1.0,3.0,McLaren,74.89,hungary,2025
+PIA,2.0,2.0,McLaren,74.941,hungary,2025
+RUS,3.0,4.0,Mercedes,75.201,hungary,2025
+LEC,4.0,1.0,Ferrari,75.372,hungary,2025
+ALO,5.0,5.0,Aston Martin,75.281,hungary,2025
+BOR,6.0,7.0,Kick Sauber,75.586,hungary,2025
+STR,7.0,6.0,Aston Martin,75.129,hungary,2025
+LAW,8.0,9.0,Racing Bulls,75.63,hungary,2025
+VER,9.0,8.0,Red Bull Racing,75.547,hungary,2025
+ANT,10.0,15.0,Mercedes,75.693,hungary,2025
+HAD,11.0,10.0,Racing Bulls,75.469,hungary,2025
+HAM,12.0,12.0,Ferrari,75.702,hungary,2025
+HUL,13.0,18.0,Kick Sauber,76.081,hungary,2025
+SAI,14.0,13.0,Williams,75.652,hungary,2025
+ALB,15.0,19.0,Williams,76.223,hungary,2025
+OCO,16.0,17.0,Haas F1 Team,76.023,hungary,2025
+TSU,17.0,20.0,Red Bull Racing,75.899,hungary,2025
+COL,18.0,14.0,Alpine,75.875,hungary,2025
+GAS,19.0,16.0,Alpine,75.966,hungary,2025
+BEA,20.0,11.0,Haas F1 Team,75.694,hungary,2025
+PIA,1.0,1.0,McLaren,68.662,Dutch,2025
+VER,2.0,3.0,Red Bull Racing,68.925,Dutch,2025
+HAD,3.0,4.0,Racing Bulls,69.208,Dutch,2025
+RUS,4.0,5.0,Mercedes,69.255,Dutch,2025
+ALB,5.0,15.0,Williams,69.652,Dutch,2025
+BEA,6.0,20.0,Haas F1 Team,70.262,Dutch,2025
+STR,7.0,19.0,Aston Martin,,Dutch,2025
+ALO,8.0,10.0,Aston Martin,69.366,Dutch,2025
+TSU,9.0,12.0,Red Bull Racing,69.622,Dutch,2025
+OCO,10.0,18.0,Haas F1 Team,70.197,Dutch,2025
+COL,11.0,16.0,Alpine,70.104,Dutch,2025
+LAW,12.0,8.0,Racing Bulls,69.383,Dutch,2025
+SAI,13.0,9.0,Williams,69.472,Dutch,2025
+HUL,14.0,17.0,Kick Sauber,70.195,Dutch,2025
+BOR,15.0,13.0,Kick Sauber,69.622,Dutch,2025
+ANT,16.0,11.0,Mercedes,69.493,Dutch,2025
+GAS,17.0,14.0,Alpine,69.637,Dutch,2025
+NOR,18.0,2.0,McLaren,68.674,Dutch,2025
+LEC,19.0,6.0,Ferrari,69.304,Dutch,2025
+HAM,20.0,7.0,Ferrari,69.261,Dutch,2025
+VER,1.0,1.0,Red Bull Racing,78.792,Italian,2025
+NOR,2.0,2.0,McLaren,78.869,Italian,2025
+PIA,3.0,3.0,McLaren,78.982,Italian,2025
+LEC,4.0,4.0,Ferrari,79.007,Italian,2025
+RUS,5.0,5.0,Mercedes,79.157,Italian,2025
+HAM,6.0,10.0,Ferrari,79.124,Italian,2025
+ALB,7.0,14.0,Williams,79.583,Italian,2025
+BOR,8.0,7.0,Kick Sauber,79.323,Italian,2025
+ANT,9.0,6.0,Mercedes,79.2,Italian,2025
+HAD,10.0,19.0,Racing Bulls,79.917,Italian,2025
+SAI,11.0,13.0,Williams,79.528,Italian,2025
+BEA,12.0,11.0,Haas F1 Team,79.446,Italian,2025
+TSU,13.0,9.0,Red Bull Racing,79.433,Italian,2025
+LAW,14.0,18.0,Racing Bulls,80.279,Italian,2025
+OCO,15.0,15.0,Haas F1 Team,79.707,Italian,2025
+GAS,16.0,20.0,Alpine,80.103,Italian,2025
+COL,17.0,17.0,Alpine,79.992,Italian,2025
+STR,18.0,16.0,Aston Martin,79.948,Italian,2025
+ALO,19.0,8.0,Aston Martin,79.362,Italian,2025
+HUL,20.0,12.0,Kick Sauber,79.498,Italian,2025
+VER,1.0,1.0,Red Bull Racing,101.117,Azerbaijan,2025
+RUS,2.0,5.0,Mercedes,101.455,Azerbaijan,2025
+SAI,3.0,2.0,Williams,101.595,Azerbaijan,2025
+ANT,4.0,4.0,Mercedes,101.464,Azerbaijan,2025
+LAW,5.0,3.0,Racing Bulls,101.537,Azerbaijan,2025
+TSU,6.0,6.0,Red Bull Racing,101.788,Azerbaijan,2025
+NOR,7.0,7.0,McLaren,101.322,Azerbaijan,2025
+HAM,8.0,12.0,Ferrari,101.821,Azerbaijan,2025
+LEC,9.0,10.0,Ferrari,101.458,Azerbaijan,2025
+HAD,10.0,8.0,Racing Bulls,101.647,Azerbaijan,2025
+BOR,11.0,13.0,Kick Sauber,102.277,Azerbaijan,2025
+BEA,12.0,15.0,Haas F1 Team,102.666,Azerbaijan,2025
+ALB,13.0,19.0,Williams,103.778,Azerbaijan,2025
+OCO,14.0,20.0,Haas F1 Team,103.004,Azerbaijan,2025
+ALO,15.0,11.0,Aston Martin,101.857,Azerbaijan,2025
+HUL,16.0,17.0,Kick Sauber,102.916,Azerbaijan,2025
+STR,17.0,14.0,Aston Martin,102.101,Azerbaijan,2025
+GAS,18.0,18.0,Alpine,103.139,Azerbaijan,2025
+COL,19.0,16.0,Alpine,102.779,Azerbaijan,2025
+PIA,20.0,9.0,McLaren,101.414,Azerbaijan,2025
+RUS,1.0,1.0,Mercedes,89.158,Singapore,2025
+VER,2.0,2.0,Red Bull Racing,89.34,Singapore,2025
+NOR,3.0,5.0,McLaren,89.586,Singapore,2025
+PIA,4.0,3.0,McLaren,89.524,Singapore,2025
+ANT,5.0,4.0,Mercedes,89.537,Singapore,2025
+LEC,6.0,7.0,Ferrari,89.784,Singapore,2025
+ALO,7.0,10.0,Aston Martin,89.955,Singapore,2025
+HAM,8.0,6.0,Ferrari,89.688,Singapore,2025
+BEA,9.0,9.0,Haas F1 Team,89.868,Singapore,2025
+SAI,10.0,18.0,Williams,90.235,Singapore,2025
+HAD,11.0,8.0,Racing Bulls,89.846,Singapore,2025
+TSU,12.0,13.0,Red Bull Racing,90.353,Singapore,2025
+STR,13.0,15.0,Aston Martin,90.949,Singapore,2025
+ALB,14.0,20.0,Williams,90.202,Singapore,2025
+LAW,15.0,12.0,Racing Bulls,90.32,Singapore,2025
+COL,16.0,16.0,Alpine,90.982,Singapore,2025
+BOR,17.0,14.0,Kick Sauber,90.82,Singapore,2025
+OCO,18.0,17.0,Haas F1 Team,90.989,Singapore,2025
+GAS,19.0,19.0,Alpine,91.261,Singapore,2025
+HUL,20.0,11.0,Kick Sauber,90.141,Singapore,2025
+VER,1.0,1.0,Red Bull Racing,92.51,United States,2025
+NOR,2.0,2.0,McLaren,92.801,United States,2025
+LEC,3.0,3.0,Ferrari,92.807,United States,2025
+HAM,4.0,5.0,Ferrari,92.912,United States,2025
+PIA,5.0,6.0,McLaren,93.084,United States,2025
+RUS,6.0,4.0,Mercedes,92.826,United States,2025
+TSU,7.0,13.0,Red Bull Racing,93.466,United States,2025
+HUL,8.0,11.0,Kick Sauber,93.334,United States,2025
+BEA,9.0,8.0,Haas F1 Team,93.139,United States,2025
+ALO,10.0,10.0,Aston Martin,93.16,United States,2025
+LAW,11.0,12.0,Racing Bulls,93.36,United States,2025
+STR,12.0,19.0,Aston Martin,93.878,United States,2025
+ANT,13.0,7.0,Mercedes,93.044,United States,2025
+ALB,14.0,18.0,Williams,93.67,United States,2025
+OCO,15.0,17.0,Haas F1 Team,94.136,United States,2025
+HAD,16.0,20.0,Racing Bulls,,United States,2025
+COL,17.0,15.0,Alpine,94.039,United States,2025
+BOR,18.0,16.0,Kick Sauber,94.125,United States,2025
+GAS,19.0,14.0,Alpine,93.599,United States,2025
+SAI,20.0,9.0,Williams,93.124,United States,2025
+NOR,1.0,1.0,McLaren,75.586,Mexico City,2025
+LEC,2.0,2.0,Ferrari,75.848,Mexico City,2025
+VER,3.0,5.0,Red Bull Racing,76.07,Mexico City,2025
+BEA,4.0,9.0,Haas F1 Team,76.46,Mexico City,2025
+PIA,5.0,7.0,McLaren,76.174,Mexico City,2025
+ANT,6.0,6.0,Mercedes,76.118,Mexico City,2025
+RUS,7.0,4.0,Mercedes,76.034,Mexico City,2025
+HAM,8.0,3.0,Ferrari,75.938,Mexico City,2025
+OCO,9.0,11.0,Haas F1 Team,76.837,Mexico City,2025
+BOR,10.0,16.0,Kick Sauber,77.412,Mexico City,2025
+TSU,11.0,10.0,Red Bull Racing,76.816,Mexico City,2025
+ALB,12.0,17.0,Williams,77.49,Mexico City,2025
+HAD,13.0,8.0,Racing Bulls,76.252,Mexico City,2025
+STR,14.0,19.0,Aston Martin,77.606,Mexico City,2025
+GAS,15.0,18.0,Alpine,77.546,Mexico City,2025
+COL,16.0,20.0,Alpine,77.67,Mexico City,2025
+SAI,17.0,12.0,Williams,76.172,Mexico City,2025
+ALO,18.0,14.0,Aston Martin,77.103,Mexico City,2025
+HUL,19.0,13.0,Kick Sauber,77.016,Mexico City,2025
+LAW,20.0,15.0,Racing Bulls,76.961,Mexico City,2025
+NOR,1.0,1.0,McLaren,69.511,São Paulo,2025
+ANT,2.0,2.0,Mercedes,69.685,São Paulo,2025
+VER,3.0,19.0,Red Bull Racing,70.403,São Paulo,2025
+RUS,4.0,6.0,Mercedes,69.88,São Paulo,2025
+PIA,5.0,4.0,McLaren,69.835,São Paulo,2025
+BEA,6.0,8.0,Haas F1 Team,69.755,São Paulo,2025
+LAW,7.0,7.0,Racing Bulls,69.95,São Paulo,2025
+HAD,8.0,5.0,Racing Bulls,69.931,São Paulo,2025
+HUL,9.0,10.0,Kick Sauber,69.985,São Paulo,2025
+GAS,10.0,9.0,Alpine,69.857,São Paulo,2025
+ALB,11.0,12.0,Williams,70.053,São Paulo,2025
+OCO,12.0,20.0,Haas F1 Team,70.438,São Paulo,2025
+SAI,13.0,15.0,Williams,70.184,São Paulo,2025
+ALO,14.0,11.0,Aston Martin,70.001,São Paulo,2025
+COL,15.0,16.0,Alpine,70.632,São Paulo,2025
+STR,16.0,14.0,Aston Martin,70.041,São Paulo,2025
+TSU,17.0,17.0,Red Bull Racing,70.711,São Paulo,2025
+HAM,18.0,13.0,Ferrari,70.016,São Paulo,2025
+LEC,19.0,3.0,Ferrari,69.801,São Paulo,2025
+BOR,20.0,18.0,Kick Sauber,,São Paulo,2025
+VER,1.0,2.0,Red Bull Racing,108.257,Las Vegas,2025
+RUS,2.0,4.0,Mercedes,108.803,Las Vegas,2025
+ANT,3.0,17.0,Mercedes,,Las Vegas,2025
+LEC,4.0,9.0,Ferrari,109.872,Las Vegas,2025
+SAI,5.0,3.0,Williams,108.296,Las Vegas,2025
+HAD,6.0,8.0,Racing Bulls,109.554,Las Vegas,2025
+HUL,7.0,11.0,Kick Sauber,112.781,Las Vegas,2025
+HAM,8.0,19.0,Ferrari,,Las Vegas,2025
+OCO,9.0,13.0,Haas F1 Team,112.987,Las Vegas,2025
+BEA,10.0,14.0,Haas F1 Team,113.094,Las Vegas,2025
+ALO,11.0,7.0,Aston Martin,109.466,Las Vegas,2025
+TSU,12.0,20.0,Red Bull Racing,,Las Vegas,2025
+GAS,13.0,10.0,Alpine,111.54,Las Vegas,2025
+LAW,14.0,6.0,Racing Bulls,109.062,Las Vegas,2025
+COL,15.0,15.0,Alpine,113.683,Las Vegas,2025
+ALB,16.0,16.0,Williams,,Las Vegas,2025
+BOR,17.0,18.0,Kick Sauber,,Las Vegas,2025
+STR,18.0,12.0,Aston Martin,112.85,Las Vegas,2025
+NOR,19.0,1.0,McLaren,107.934,Las Vegas,2025
+PIA,20.0,5.0,McLaren,108.961,Las Vegas,2025
